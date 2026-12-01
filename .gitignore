@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# Downloaded models & runtime logs
+models/*.tflite
+models/*.task
+logs/
+*.csv
+*.mp4
+*.mkv
+
+# OS & Editor
+.DS_Store
+.vscode/
+.idea/
+*.swp

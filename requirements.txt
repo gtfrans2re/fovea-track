@@ -1,0 +1,7 @@
+numpy>=1.26.4,<2.0.0
+opencv-python-headless>=4.10.0.84
+mediapipe==0.10.35
+scipy>=1.13.0
+pydantic>=2.10.0
+pygame>=2.6.1
+psutil>=7.0.0
